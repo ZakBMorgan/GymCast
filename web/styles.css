@@ -137,7 +137,7 @@ select:disabled { cursor: wait; color: var(--muted); }
 /* Location heading */
 .location-heading { padding-block: 22px 16px; }
 .eyebrow { font-size: 12px; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-h2 { margin-top: 4px; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -0.025em; overflow-wrap: anywhere; }
+.location-heading h2 { margin-top: 4px; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -0.025em; overflow-wrap: anywhere; }
 .heading-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 12px; }
 .status-pill {
   display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px;
@@ -197,7 +197,7 @@ h2 { margin-top: 4px; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; let
 /* 24-hour bar chart: one button per hour, colored by crowd level. */
 .chart-card, .accuracy-card { margin-top: 16px; padding: 22px 24px 20px; }
 .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
-h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
+h3, .accuracy-card h2, .about h2 { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; padding: 0; font-size: 13px; color: var(--muted); }
 .legend li { display: inline-flex; align-items: center; gap: 6px; }
 .legend li span { opacity: 0.8; }
@@ -305,6 +305,9 @@ path.history-actual, path.history-predicted { fill: none; }
 .method { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .method summary { width: fit-content; cursor: pointer; color: var(--accent); font-weight: 600; }
 .method p { max-width: 70ch; margin-top: 8px; }
+
+.about { margin-top: 24px; }
+.about p { max-width: 70ch; margin-top: 8px; font-size: 14px; color: var(--muted); }
 
 .site-footer { display: grid; gap: 4px; padding-block: 28px 40px; font-size: 13px; color: var(--muted); }
 
